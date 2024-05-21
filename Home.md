@@ -10,6 +10,3 @@ Key points:
 
 Stuff:
 - [initial setup](init)
-- [Gradle setup](gradle/setup)
-- [Initializing Srpring boot](springboot/init)
-- [Initialising Angular](angular/init)
