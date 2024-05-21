@@ -1,9 +1,5 @@
 ## Initial setup
 
-- built an empty project in GitHub
-- pulled it to Dev VM (Linux/Debian 11, Corretto Java 17, Gradle on $PATH)
-- working on branch main initially
-
 Initial build:
 ```
 mkdir .ssh
@@ -19,5 +15,12 @@ echo "deb [signed-by=/usr/share/keyrings/corretto-keyring.gpg] https://apt.corre
 sudo apt-get update; sudo apt-get install -y java-17-amazon-corretto-jdk
 
 
-sudo apt install git gradle
+sudo apt install git
 ```
+
+### Gradle
+Gradle a la Debian is v4, we need a later version, so:
+
+- get binaries from https://gradle.org/
+- unzip to /opt/gradle/8.7
+- ln -s /opt/gradle/8.7/bin/gradle /usr/bin/gradle
