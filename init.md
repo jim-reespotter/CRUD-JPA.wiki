@@ -24,3 +24,19 @@ Gradle a la Debian is v4, we need a later version, so:
 - get binaries from https://gradle.org/
 - unzip to /opt/gradle/8.7
 - ln -s /opt/gradle/8.7/bin/gradle /usr/bin/gradle
+
+### Clone bare project:
+git clone git@github.com:jim-reespotter/CRUD-JPA.git
+cd CRUD-JPA
+
+## Set up Gradle project:
+
+- gradle init
+- 1 - applciation
+- 1 - application
+- 1 - java
+- 17 - target version
+- 2 application adn library
+- 2 Groovy DSL
+- no - new fangled configs
+
