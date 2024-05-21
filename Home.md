@@ -7,3 +7,8 @@ Key points:
 - each  object type/DB table/? will have a list view and a details view
 - some means of referencing from one type/details to another type/details
 - type lists to be searchable/sortable
+
+Stuff:
+- [Gradle setup](gradle/setup)
+- [Initializing Srpring boot](springboot/init)
+- [Initialising Angular](angular/init)
