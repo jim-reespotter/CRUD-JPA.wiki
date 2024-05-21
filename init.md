@@ -40,3 +40,5 @@ cd CRUD-JPA
 - 2 Groovy DSL
 - no - new fangled configs
 
+## Project layout:
+- we're going for java backend in srv/main/java, angular frontend in srv/main/angular... so move stuff around
