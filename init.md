@@ -29,16 +29,3 @@ Gradle a la Debian is v4, we need a later version, so:
 git clone git@github.com:jim-reespotter/CRUD-JPA.git
 cd CRUD-JPA
 
-## Set up Gradle project:
-
-- gradle init
-- 1 - applciation
-- 1 - application
-- 1 - java
-- 17 - target version
-- 2 application adn library
-- 2 Groovy DSL
-- no - new fangled configs
-
-## Project layout:
-- we're going for java backend in srv/main/java, angular frontend in srv/main/angular... so move stuff around
