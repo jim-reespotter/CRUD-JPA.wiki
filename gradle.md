@@ -21,3 +21,7 @@ So now we want subprojects - one for angular, one for Springboot backend
 
 (goes off to set up Spring boot https://github.com/jim-reespotter/CRUD-JPA/wiki/springboot#spring-boot-backend)
 
+So now we need subproject (spring boot) to build when we call build on main project:
+
+
+
