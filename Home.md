@@ -9,6 +9,7 @@ Key points:
 - type lists to be searchable/sortable
 
 Stuff:
+- [initial setup](init)
 - [Gradle setup](gradle/setup)
 - [Initializing Srpring boot](springboot/init)
 - [Initialising Angular](angular/init)
