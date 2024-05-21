@@ -11,7 +11,7 @@ ssh-add -L > .ssh/authorized_keys
 
 ## install sudo, add self to sudo group, then:
 
-sudo apt install gpg git gradle
+sudo apt install gpg git gradle npm
 
 ## install corretto
 wget -O - https://apt.corretto.aws/corretto.key | sudo gpg --dearmor -o /usr/share/keyrings/corretto-keyring.gpg && \
