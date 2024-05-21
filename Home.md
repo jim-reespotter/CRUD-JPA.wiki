@@ -10,3 +10,5 @@ Key points:
 
 Stuff:
 - [initial setup](init)
+- [Springboot initial setup](springboot/init)
+- [Angular setup](angular/init)
