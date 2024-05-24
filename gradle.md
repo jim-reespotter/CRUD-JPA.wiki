@@ -5,3 +5,5 @@ Key bits:
 - [frontend/build.gradle](https://github.com/jim-reespotter/CRUD-JPA/commit/f9de8ad91e68e6c6aac08bfcf6d1eda95b837aa6#diff-f7bb75842b0b5b7847a7eaa1dfb859a0a3e12d4b91f635dc40780f47c09fff92) - define gradle tasks for angular
 - [settings.gradle](https://github.com/jim-reespotter/CRUD-JPA/commit/f9de8ad91e68e6c6aac08bfcf6d1eda95b837aa6#diff-7f825392aa37acd1cee0c2e7b9bb7366ad6eac64f3e6cdd816e156bcb69d30de) - include subprojects
 
+This is still not quite right, doesn't rebuild Angular + copy it into place all in one go.
+
