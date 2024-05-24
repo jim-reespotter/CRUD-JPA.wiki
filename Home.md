@@ -1,6 +1,6 @@
 ## Welcome to the CRUD-JPA wiki!
 
-The aim of this project is to demonstrate a simple CRUD webapp built with Spring-boot JPA and Angular.
+The aim of this project is to demonstrate a simple CRUD webapp built with Spring-boot JPA and Angular, along witha  bunch of diffs for how to add individual features.
 
 Key points:
 - no authentication - for demo puposes it would just complicate things
